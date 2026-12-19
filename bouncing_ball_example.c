@@ -10,6 +10,10 @@ int main(void) {
     int nx = 30;
     int ny = 10;
 
+    int ball_r = 255, ball_g = 255, ball_b = 255;
+
+    int background_r = 0, background_g = 0, background_b = 0;
+
     int ball_x = 10;
     int ball_y = 3;
 
