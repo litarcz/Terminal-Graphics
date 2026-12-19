@@ -42,9 +42,9 @@ int main(void) {
         {
             for (int i = 0; i < nx; i++) {
                 if (i == ball_x && j == ball_y) {
-                    printf("\033[38;2;255;255;255m█");
+                    printf("\033[38;2;%d;%d;%dm█", ball_r, ball_g, ball_b);
                 } else {
-                    printf("\033[38;2;0;0;0m█");
+                    printf("\033[38;2;%d;%d;%dm█", background_r, background_g, background_b);
                 }
             }
             printf("\033[0m\n");
