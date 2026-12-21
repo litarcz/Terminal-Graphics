@@ -15,7 +15,6 @@ int main(void){
     ri1 = 0, gi1 = 0, bi1 = 255;
     ri2 = 0, gi2 = 0, bi2 = 0;
 
-    if(n1==1){n1 = 2;}
     for (int j = 0; j < n2; j += 2)
     {
         float t = (float)j / n2;
